@@ -86,6 +86,8 @@
 
 <script setup>
 import { computed, onMounted, ref, watch } from "vue";
+import { Splide, SplideSlide } from "@splidejs/vue-splide";
+
 import Countdown from "../Countdown/Countdown.vue";
 
 import PhotoSwipeLighbox from "photoswipe/lightbox";

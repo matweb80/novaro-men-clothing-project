@@ -9,14 +9,14 @@
       >
       <base-section class="user-info-section success-buy-box"
         ><font-awesome-icon
-          icon="fa-solid fa-shopping-bag"
+          icon="fa-solid fa-bag-shopping"
           class="success-buy-icon"
         />
         {{ user.paidOrders }} خرید موفق
       </base-section>
       <base-section class="user-info-section comments-box"
         ><font-awesome-icon
-          icon="fa-regular fa-commenting"
+          icon="fa-regular fa-comment"
           class="success-buy-icon"
         />
         <span v-if="user.comments > 0">{{ user.comments }} کامنت گذاشتی</span

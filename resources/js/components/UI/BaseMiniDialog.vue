@@ -11,7 +11,7 @@
           </slot>
           <slot name="actions">
             <font-awesome-icon
-              icon="fa-solid fa-close"
+              icon="fa-solid fa-xmark"
               class="close-icon"
               @click="tryClose"
             />

@@ -66,22 +66,57 @@ const ShippingReturnsApp = defineAsyncComponent(
 const PrivacyPolicyApp = defineAsyncComponent(
     () => import("./PrivacyPolicyApp.vue"),
 );
-const TermsApp = defineAsyncComponent(
-    () => import("./TermsApp.vue"),
-);
+const TermsApp = defineAsyncComponent(() => import("./TermsApp.vue"));
 
 import { useProductPageAppData } from "./composables/useProductPageAppData.js";
 import { useCategoryProductsAppData } from "./composables/useCategoryProductsAppData.js";
 import { useTagProductsAppData } from "./composables/useTagProductsAppData.js";
 
 // Fontawesome Icons
+// Font Awesome - Only required icons
 import { library } from "@fortawesome/fontawesome-svg-core";
-import { fas } from "@fortawesome/free-solid-svg-icons";
-import { far } from "@fortawesome/free-regular-svg-icons";
-import { fab } from "@fortawesome/free-brands-svg-icons";
+
+import {
+    faChevronLeft,
+    faChevronRight,
+    faReply,
+    faAngleDown,
+    faCheck,
+    faSliders,
+    faMagnifyingGlass,
+    faRotateRight,
+    faXmark,
+} from "@fortawesome/free-solid-svg-icons";
+
+import { faClock } from "@fortawesome/free-regular-svg-icons";
+
+import {
+    faTelegram,
+    faWhatsapp,
+    faInstagram,
+    faYoutube,
+    faThreads,
+} from "@fortawesome/free-brands-svg-icons";
+
 import { FontAwesomeIcon } from "@fortawesome/vue-fontawesome";
 
-library.add(fas, far, fab);
+library.add(
+    faChevronLeft,
+    faChevronRight,
+    faReply,
+    faAngleDown,
+    faCheck,
+    faSliders,
+    faMagnifyingGlass,
+    faRotateRight,
+    faXmark,
+    faClock,
+    faTelegram,
+    faWhatsapp,
+    faInstagram,
+    faYoutube,
+    faThreads,
+);
 //
 
 // AOS (Animate On Scroll)
@@ -92,7 +127,6 @@ AOS.init();
 
 //splide slider
 import "@splidejs/vue-splide/css";
-import { Splide, SplideSlide } from "@splidejs/vue-splide";
 //photo swipe
 import "photoswipe/style.css";
 import "../css/photoswipe-custom.css";
@@ -138,8 +172,6 @@ async function loadMessages(locale) {
     app.component("base-fade-on-scroll", BaseFadeOnScroll);
     app.component("base-mini-dialog", BaseMiniDialog);
     app.component("base-breadcrumb", BaseBreadcrumb);
-    app.component("Splide", Splide);
-    app.component("SplideSlide", SplideSlide);
 
     // Fontawesome Icons Component
     app.component("font-awesome-icon", FontAwesomeIcon);
@@ -181,8 +213,6 @@ async function loadMessages(locale) {
     productPageApp.component("base-fade-on-scroll", BaseFadeOnScroll);
     productPageApp.component("base-mini-dialog", BaseMiniDialog);
     productPageApp.component("base-breadcrumb", BaseBreadcrumb);
-    productPageApp.component("Splide", Splide);
-    productPageApp.component("SplideSlide", SplideSlide);
 
     // Fontawesome Icons Component
     productPageApp.component("font-awesome-icon", FontAwesomeIcon);

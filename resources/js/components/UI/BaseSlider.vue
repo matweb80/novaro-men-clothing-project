@@ -10,8 +10,13 @@
 
 <script>
 import { computed, onMounted, onUnmounted, ref } from "vue";
+import { Splide, SplideSlide } from "@splidejs/vue-splide";
 
 export default {
+  components: {
+    Splide,
+    SplideSlide,
+  },
   props: ["products"],
   setup(props) {
     const splideRef = ref(null);
@@ -45,7 +50,7 @@ export default {
         gap: "24px",
         padding: 8,
         keyboard: true,
-        autoHeight: false
+        autoHeight: false,
       };
     });
 
@@ -106,6 +111,6 @@ export default {
 }
 
 .splide__list {
-    padding: 8px 0!important;
+  padding: 8px 0 !important;
 }
 </style>
