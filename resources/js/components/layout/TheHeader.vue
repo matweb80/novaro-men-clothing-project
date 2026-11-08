@@ -1,6 +1,6 @@
 <script setup>
 import { ref, onMounted, onUnmounted, computed } from "vue";
-import { useCart } from "@/composables/useCart";
+import { useCart } from "@cart/composables/useCart";
 import { toFa } from "@/utils/formatPrice";
 import DesktopNavigation from "./DesktopNavigation.vue";
 import BaseLogo from "../UI/BaseLogo.vue";

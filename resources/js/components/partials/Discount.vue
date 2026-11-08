@@ -2,7 +2,7 @@
 import { onMounted, ref, watch } from "vue";
 import { formatToman } from "@/utils/formatPrice";
 import { useDiscount } from "@/composables/useDiscount";
-import { useCart } from "@/composables/useCart";
+import { useCart } from "@cart/composables/useCart";
 
 const discount = ref(null);
 const cartName = ref("my-cart");

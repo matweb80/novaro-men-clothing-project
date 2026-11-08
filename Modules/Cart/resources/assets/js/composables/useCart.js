@@ -1,5 +1,5 @@
 import { ref, computed, reactive } from "vue";
-import { http } from "../utils/http";
+import { http } from "@/utils/http";
 
 const cart = reactive({
     items: [],

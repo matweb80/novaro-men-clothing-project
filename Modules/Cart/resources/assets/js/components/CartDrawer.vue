@@ -1,6 +1,6 @@
 <script setup>
 import { ref, nextTick, onMounted } from "vue";
-import { useCart } from "@/composables/useCart";
+import { useCart } from "@cart/composables/useCart";
 import { useBodyScrollLock } from "@/composables/useBodyScrollLock";
 import { useFocusTrap } from "@/composables/useFocusTrap";
 import { formatToman, toFa } from "@/utils/formatPrice";
@@ -119,7 +119,7 @@ defineExpose({ open, close });
                 @change="
                   changeQuantity(
                     item.id,
-                    $event.target.value,
+                    Number($event.target.value),
                     item.product.slug,
                     'my-cart'
                   )
@@ -206,6 +206,8 @@ select.item-select:focus {
 select.change-quantity-select {
   text-align: center;
   border: 0 !important;
+  background: none;
+  padding: 0;
 }
 
 .cart-item__media {

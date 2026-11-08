@@ -1,7 +1,7 @@
 <script setup>
 import { formatToman } from "@/utils/formatPrice";
 import { computed, onMounted } from "vue";
-import { useCart } from "../../composables/useCart";
+import { useCart } from "@cart/composables/useCart";
 
 const props = defineProps({
   product: { type: Object, required: true },

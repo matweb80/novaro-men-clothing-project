@@ -59,7 +59,7 @@ const TagProductsApp = defineAsyncComponent(
     () => import("./TagProductsApp.vue"),
 );
 const CheckoutApp = defineAsyncComponent(() => import("./CheckoutApp.vue"));
-const CartApp = defineAsyncComponent(() => import("./CartApp.vue"));
+const CartApp = defineAsyncComponent(() => import("@cart/CartApp.vue"));
 const ShippingReturnsApp = defineAsyncComponent(
     () => import("./ShippingReturnsApp.vue"),
 );

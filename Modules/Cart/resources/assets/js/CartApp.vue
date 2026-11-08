@@ -3,5 +3,5 @@
 </template>
 
 <script setup>
-import CartPage from "@/components/pages/CartPage.vue";
+import CartPage from "@cart/pages/CartPage.vue";
 </script>

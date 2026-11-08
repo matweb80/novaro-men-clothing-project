@@ -1,5 +1,5 @@
 <script setup>
-import { useCart } from "@/composables/useCart";
+import { useCart } from "@cart/composables/useCart";
 import { useWishlist } from "@/composables/useWishlist";
 import { formatToman, discountPercent, toFa } from "@/utils/formatPrice";
 import { computed, onMounted, ref } from "vue";

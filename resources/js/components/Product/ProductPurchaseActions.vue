@@ -1,7 +1,7 @@
 <script setup>
 import { useWishlist } from "@/composables/useWishlist";
 import { computed, onMounted } from "vue";
-import { useCart } from "../../composables/useCart";
+import { useCart } from "@cart/composables/useCart";
 
 const props = defineProps({
   product: { type: Object, required: true },

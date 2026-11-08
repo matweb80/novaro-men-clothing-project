@@ -26,7 +26,7 @@ import AnnouncementBar from "@/components/layout/AnnouncementBar.vue";
 import TheHeader from "@/components/layout/TheHeader.vue";
 import SearchOverlay from "@/components/layout/SearchOverlay.vue";
 import MobileNavigation from "@/components/layout/MobileNavigation.vue";
-import CartDrawer from "@/components/layout/CartDrawer.vue";
+import CartDrawer from "@cart/components/CartDrawer.vue";
 import TheFooter from "@/components/layout/TheFooter.vue";
 import HomeView from "@/views/HomeView.vue";
 import { http } from "@/utils/http";
@@ -41,8 +41,6 @@ onMounted(async () => {
     console.error("Unable to load categories", error);
   }
 });
-
-console.log(categories);
 
 const mobileNavRef = ref(null);
 const searchOverlayRef = ref(null);

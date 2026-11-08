@@ -2,7 +2,6 @@
 import { computed, ref, toRef } from "vue";
 import { shopCategoryLink } from "@/utils/url";
 import { useProductOptions } from "@/composables/useProductOptions";
-import { useProductPurchase } from "@/composables/useProductPurchase";
 import ProductPrice from "./ProductPrice.vue";
 import ProductStock from "./ProductStock.vue";
 import ProductPurchaseActions from "./ProductPurchaseActions.vue";

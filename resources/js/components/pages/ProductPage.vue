@@ -15,7 +15,7 @@
 
   <CartDrawer ref="cartDrawerRef" />
 
-  <ProductView :slug="slug"/>
+  <ProductView :slug="slug" />
 
   <TheFooter />
 </template>
@@ -26,7 +26,7 @@ import AnnouncementBar from "@/components/layout/AnnouncementBar.vue";
 import TheHeader from "@/components/layout/TheHeader.vue";
 import SearchOverlay from "@/components/layout/SearchOverlay.vue";
 import MobileNavigation from "@/components/layout/MobileNavigation.vue";
-import CartDrawer from "@/components/layout/CartDrawer.vue";
+import CartDrawer from "@cart/components/CartDrawer.vue";
 import TheFooter from "@/components/layout/TheFooter.vue";
 import ProductView from "@/views/ProductView.vue";
 import { http } from "@/utils/http";

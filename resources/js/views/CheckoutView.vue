@@ -7,7 +7,7 @@ import locations from "@/data/locations.json";
 import multiselect from "@vueform/multiselect";
 import "@vueform/multiselect/themes/default.css";
 
-import { useCart } from "@/composables/useCart";
+import { useCart } from "@cart/composables/useCart";
 import { useCheckout } from "@/composables/useCheckout";
 import { formatToman, toFa } from "@/utils/formatPrice";
 

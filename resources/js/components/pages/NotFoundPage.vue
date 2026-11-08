@@ -24,7 +24,7 @@ import AnnouncementBar from "@/components/layout/AnnouncementBar.vue";
 import TheHeader from "@/components/layout/TheHeader.vue";
 import SearchOverlay from "@/components/layout/SearchOverlay.vue";
 import MobileNavigation from "@/components/layout/MobileNavigation.vue";
-import CartDrawer from "@/components/layout/CartDrawer.vue";
+import CartDrawer from "@cart/components/CartDrawer.vue";
 import TheFooter from "@/components/layout/TheFooter.vue";
 import NotFound from "@/profile/pages/NotFound.vue";
 

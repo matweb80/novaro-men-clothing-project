@@ -1,4 +1,4 @@
-import { visualizer } from "rollup-plugin-visualizer";
+import { fileURLToPath } from "node:url";
 import { defineConfig } from "vite";
 import laravel from "laravel-vite-plugin";
 import vue from "@vitejs/plugin-vue";
@@ -16,12 +16,12 @@ export default defineConfig({
             refresh: true,
         }),
         vue(),
-        visualizer({
-            filename: "stats.html",
-            template: "treemap",
-            open: true,
-            gzipSize: true,
-            brotliSize: true,
-        }),
     ],
+    resolve: {
+        alias: {
+            "@cart": fileURLToPath(
+                new URL("./Modules/Cart/resources/assets/js", import.meta.url),
+            ),
+        },
+    },
 });

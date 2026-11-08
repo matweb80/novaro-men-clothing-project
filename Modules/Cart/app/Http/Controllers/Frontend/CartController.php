@@ -2,14 +2,10 @@
 
 namespace Modules\Cart\Http\Controllers\Frontend;
 
-use App\Http\Controllers\Controller as ControllersController;
-use Modules\Cart\Helpers\Cart;
-use App\Models\Product;
-use Illuminate\Http\Request;
-use Illuminate\Routing\Controller;
+use App\Http\Controllers\Controller;
 use Artesaos\SEOTools\Facades\SEOMeta;
 
-class CartController extends ControllersController
+class CartController extends Controller
 {
     public function cart()
     {

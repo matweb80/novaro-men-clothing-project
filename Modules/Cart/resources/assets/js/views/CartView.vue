@@ -2,7 +2,7 @@
 import { computed, onMounted, ref } from "vue";
 import Breadcrumb from "@/components/layout/Breadcrumb.vue";
 import Discount from "@/components/partials/Discount.vue";
-import { useCart } from "@/composables/useCart";
+import { useCart } from "@cart/composables/useCart";
 import { formatToman, toFa } from "@/utils/formatPrice";
 
 const {
