@@ -4,12 +4,15 @@ namespace App\Models;
 
 // use Illuminate\Contracts\Auth\MustVerifyEmail;
 
-use App\Notifications\ResetPassword as ResetPasswordNotification;
-use App\Notifications\VerifyEmail as VerifyEmailNotification;
+use Modules\Auth\Notifications\ResetPassword as ResetPasswordNotification;
+use Modules\Auth\Notifications\VerifyEmail as VerifyEmailNotification;
 use Illuminate\Contracts\Auth\MustVerifyEmail;
 use Illuminate\Database\Eloquent\Factories\HasFactory;
 use Illuminate\Foundation\Auth\User as Authenticatable;
 use Illuminate\Notifications\Notifiable;
+use Modules\Auth\Models\ActiveCode;
+use Modules\Checkout\Models\Address;
+use Modules\Order\Models\Order;
 
 class User extends Authenticatable implements MustVerifyEmail
 {

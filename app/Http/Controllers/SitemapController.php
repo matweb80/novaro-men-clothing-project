@@ -2,8 +2,8 @@
 
 namespace App\Http\Controllers;
 
-use App\Models\Category;
-use App\Models\Tag;
+use Modules\Product\Models\Category;
+use Modules\Product\Models\Tag;
 use Illuminate\Http\Request;
 
 class SitemapController extends Controller

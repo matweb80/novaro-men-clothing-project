@@ -11,9 +11,8 @@ return new class extends Migration
      */
     public function up(): void
     {
-        Schema::table('discounts', function (Blueprint $table) {
-            $table->dropColumn('user');
-        });
+        // The user relationship is handled by the discount_user pivot table.
+        // No legacy "user" column exists in the discounts table.
     }
 
     /**
@@ -21,8 +20,6 @@ return new class extends Migration
      */
     public function down(): void
     {
-        Schema::table('discounts', function (Blueprint $table) {
-            $table->string('user')->nullable();
-        });
+        // Nothing to reverse.
     }
 };

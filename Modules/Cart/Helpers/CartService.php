@@ -2,7 +2,7 @@
 
 namespace Modules\Cart\Helpers;
 
-use App\Models\Product;
+use Modules\Product\Models\Product;
 use Illuminate\Support\Str;
 use Illuminate\Database\Eloquent\Model;
 use Modules\Discount\Models\Discount;

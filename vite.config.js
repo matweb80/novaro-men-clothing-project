@@ -22,6 +22,12 @@ export default defineConfig({
             "@cart": fileURLToPath(
                 new URL("./Modules/Cart/resources/assets/js", import.meta.url),
             ),
+            "@product": fileURLToPath(
+                new URL(
+                    "./Modules/Product/resources/assets/js",
+                    import.meta.url,
+                ),
+            ),
         },
     },
 });

@@ -2,8 +2,8 @@
 
 namespace Modules\Discount\Models;
 
-use App\Models\Category;
-use App\Models\Product;
+use Modules\Product\Models\Category;
+use Modules\Product\Models\Product;
 use App\Models\User;
 use Illuminate\Database\Eloquent\Model;
 use Illuminate\Database\Eloquent\Factories\HasFactory;

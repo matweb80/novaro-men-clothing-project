@@ -1,6 +1,6 @@
 <?php
 
-use App\Models\Category;
+use Modules\Product\Models\Category;
 use Illuminate\Support\Facades\Route;
 use Illuminate\Support\HtmlString;
 use Illuminate\Support\Str;

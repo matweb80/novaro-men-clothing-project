@@ -1,5 +1,14 @@
 {
     "Discount": true,
     "Cart": true,
-    "Main": true
+    "Main": true,
+    "Product": true,
+    "Order": true,
+    "Settings": true,
+    "Admin": true,
+    "Auth": true,
+    "Checkout": true,
+    "Profile": true,
+    "Comment": true,
+    "Contact": true
 }

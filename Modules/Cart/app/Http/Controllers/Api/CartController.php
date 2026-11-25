@@ -3,7 +3,7 @@
 namespace Modules\Cart\Http\Controllers\Api;
 
 use App\Http\Controllers\Controller;
-use App\Models\Product;
+use Modules\Product\Models\Product;
 use Illuminate\Http\Request;
 use Modules\Cart\Helpers\Cart;
 

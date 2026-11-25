@@ -3,9 +3,9 @@
 namespace App\Http\Controllers\Vue;
 
 use App\Http\Controllers\Controller;
-use App\Models\Category;
-use App\Models\Product;
-use App\Models\Tag;
+use Modules\Product\Models\Category;
+use Modules\Product\Models\Product;
+use Modules\Product\Models\Tag;
 use Illuminate\Http\Request;
 
 class SearchController extends Controller
