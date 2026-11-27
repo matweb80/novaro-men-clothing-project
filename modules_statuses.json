@@ -10,5 +10,7 @@
     "Checkout": true,
     "Profile": true,
     "Comment": true,
-    "Contact": true
+    "Contact": true,
+    "Pages": true,
+    "Api": true
 }

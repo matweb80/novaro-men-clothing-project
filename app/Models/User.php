@@ -12,6 +12,7 @@ use Illuminate\Foundation\Auth\User as Authenticatable;
 use Illuminate\Notifications\Notifiable;
 use Modules\Auth\Models\ActiveCode;
 use Modules\Checkout\Models\Address;
+use Modules\Comment\Models\Comment;
 use Modules\Order\Models\Order;
 
 class User extends Authenticatable implements MustVerifyEmail

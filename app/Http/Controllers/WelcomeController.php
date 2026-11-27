@@ -16,7 +16,6 @@ class WelcomeController extends Controller
 
         SEOMeta::setKeywords('خرید ' . ', وبسایت فروشگاهی ' . ', Shopping Website ' . ', فروشگاه , ' . config('app.name') . ' , ' . config('app.persian_name'));
 
-        auth()->loginUsingId(1);
         return view('welcome');
     }
 }

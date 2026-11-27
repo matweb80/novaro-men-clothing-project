@@ -43,7 +43,7 @@ class PaymentController extends Controller
 
             $order->products()->attach($orderItems);
 
-            $paymentConfig = config('payment');
+            $paymentConfig = config('checkout.payment');
 
             $payment = new ShetabitPayment($paymentConfig);
 
@@ -72,7 +72,7 @@ class PaymentController extends Controller
 
     public function callback(Request $request)
     {
-        $paymentConfig = config('payment');
+        $paymentConfig = config('checkout.payment');
 
         $payment_obj = new ShetabitPayment($paymentConfig);
 

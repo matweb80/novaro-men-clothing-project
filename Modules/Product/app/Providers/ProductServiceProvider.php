@@ -3,11 +3,13 @@
 namespace Modules\Product\Providers;
 
 use Illuminate\Support\Facades\Blade;
+use Illuminate\Support\Facades\Cache;
 use Illuminate\Support\ServiceProvider;
 use Nwidart\Modules\Traits\PathNamespace;
 use RecursiveDirectoryIterator;
 use RecursiveIteratorIterator;
 use Modules\Product\Console\Commands\ExpireSpecialProducts;
+use Modules\Product\Models\Product;
 
 class ProductServiceProvider extends ServiceProvider
 {
@@ -28,6 +30,16 @@ class ProductServiceProvider extends ServiceProvider
         $this->registerConfig();
         $this->registerViews();
         $this->loadMigrationsFrom(module_path($this->name, 'database/migrations'));
+        if (! app()->runningInConsole() && !Cache::has('sale_expiration_checked')) {
+            Cache::put('sale_expiration_checked', true, now()->addMinutes(2));
+            Product::whereNotNull('sale_price')->where('sale_end_at', '<=', now())->update([
+                'sale_price' => null,
+                'sale_start_at' => null,
+                'sale_end_at' => null,
+                'is_on_special_sale' => 0,
+                'updated_at' => now(),
+            ]);
+        }
     }
 
     /**

@@ -242,7 +242,7 @@ class Product extends Model
     {
         return $this->created_at
             && $this->created_at->gte(
-                now()->subHours(config('shop.product_new_hours', 48))
+                now()->subHours(config('product.shop.product_new_hours', 48))
             );
     }
 
